@@ -1,0 +1,27 @@
+KALA
+CHI a = 10;
+CHI b = 5;
+
+CHI (a > b) {
+    PRIMERA SANGRE "a es mayor que b";
+} CHI NO {
+    PRIMERA SANGRE "a no es mayor que b";
+}
+EXIBE
+
+
+KALA
+CHI a = 10;
+CHI b = 5;
+CHI c = a SM b;
+PRIMERA SANGRE "El valor de c es: " + c;
+EXIBE
+
+KALA
+CHI a = 10;
+CHI b = 5;
+CHI c = a SM b;
+CHI d = 15;
+PRIMERA SANGRE "El valor de c es: " + c;
+EXIBE
+
